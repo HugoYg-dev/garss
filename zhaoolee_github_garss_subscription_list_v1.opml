@@ -14,8 +14,6 @@
             xmlUrl="https://www.jokerps.com/feed" htmlUrl="https://www.jokerps.com/feed"/>
       <outline text="小众软件" title="小众软件" type="rss"  
             xmlUrl="https://www.appinn.com/feed/" htmlUrl="https://www.appinn.com/feed/"/>
-      <outline text="懒得勤快的博客" title="懒得勤快的博客" type="rss"  
-            xmlUrl="https://masuit.com/rss" htmlUrl="https://masuit.com/rss"/>
       <outline text="反斗限免" title="反斗限免" type="rss"  
             xmlUrl="https://free.apprcn.com/feed/" htmlUrl="https://free.apprcn.com/feed/"/>
       <outline text="异次元软件世界" title="异次元软件世界" type="rss"  
@@ -374,24 +372,6 @@
             xmlUrl="https://iseex.github.io/feed" htmlUrl="https://iseex.github.io/feed"/>
       <outline text="理想生活实验室" title="理想生活实验室" type="rss"  
             xmlUrl="https://www.toodaylab.com/rss" htmlUrl="https://www.toodaylab.com/rss"/>
-      <outline text="Behance" title="Behance" type="rss"  
-            xmlUrl="https://www.behance.net/feeds/projects" htmlUrl="https://www.behance.net/feeds/projects"/>
-      <outline text="Behance官方博客" title="Behance官方博客" type="rss"  
-            xmlUrl="https://medium.com/feed/@behance" htmlUrl="https://medium.com/feed/@behance"/>
-      <outline text="Pinterest" title="Pinterest" type="rss"  
-            xmlUrl="https://newsroom.pinterest.com/en/feed/posts.xml" htmlUrl="https://newsroom.pinterest.com/en/feed/posts.xml"/>
-      <outline text="优设" title="优设" type="rss"  
-            xmlUrl="https://www.uisdc.com/feed" htmlUrl="https://www.uisdc.com/feed"/>
-      <outline text="腾讯CDC" title="腾讯CDC" type="rss"  
-            xmlUrl="https://cdc.tencent.com/feed/" htmlUrl="https://cdc.tencent.com/feed/"/>
-      <outline text="ID公社" title="ID公社" type="rss"  
-            xmlUrl="http://feeds.feedburner.com/ID" htmlUrl="http://feeds.feedburner.com/ID"/>
-      <outline text="摄影世界" title="摄影世界" type="rss"  
-            xmlUrl="https://feedx.net/rss/photoworld.xml" htmlUrl="https://feedx.net/rss/photoworld.xml"/>
-      <outline text="Design Milk" title="Design Milk" type="rss"  
-            xmlUrl="https://design-milk.com/feed/" htmlUrl="https://design-milk.com/feed/"/>
-      <outline text="Smashing Magazine" title="Smashing Magazine" type="rss"  
-            xmlUrl="https://www.smashingmagazine.com/feed/" htmlUrl="https://www.smashingmagazine.com/feed/"/>
       <outline text="知乎" title="知乎" type="rss"  
             xmlUrl="https://www.zhihu.com/rss" htmlUrl="https://www.zhihu.com/rss"/>
       <outline text="湾区日报" title="湾区日报" type="rss"  

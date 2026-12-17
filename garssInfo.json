@@ -26,11 +26,6 @@
             "xmlUrl": "https://www.appinn.com/feed/"
         },
         {
-            "description": "懒得勤快，互联网分享精神，勤于发现，乐于分享",
-            "title": "懒得勤快的博客",
-            "xmlUrl": "https://masuit.com/rss"
-        },
-        {
             "description": "反斗软件旗下软件限免资讯网站",
             "title": "反斗限免",
             "xmlUrl": "https://free.apprcn.com/feed/"
@@ -924,51 +919,6 @@
             "description": "为更理想的生活",
             "title": "理想生活实验室",
             "xmlUrl": "https://www.toodaylab.com/rss"
-        },
-        {
-            "description": "Adobe旗下设计网站Behance",
-            "title": "Behance",
-            "xmlUrl": "https://www.behance.net/feeds/projects"
-        },
-        {
-            "description": "Behance官方博客",
-            "title": "Behance官方博客",
-            "xmlUrl": "https://medium.com/feed/@behance"
-        },
-        {
-            "description": "图片设计社交",
-            "title": "Pinterest",
-            "xmlUrl": "https://newsroom.pinterest.com/en/feed/posts.xml"
-        },
-        {
-            "description": "优秀设计联盟-优设网-设计师交流学习平台-看设计文章，学软件教程，找灵感素材，尽在优设网！",
-            "title": "优设",
-            "xmlUrl": "https://www.uisdc.com/feed"
-        },
-        {
-            "description": "腾讯用户研究与体验设计部",
-            "title": "腾讯CDC",
-            "xmlUrl": "https://cdc.tencent.com/feed/"
-        },
-        {
-            "description": "发现有意味的设计",
-            "title": "ID公社",
-            "xmlUrl": "http://feeds.feedburner.com/ID"
-        },
-        {
-            "description": "你的随身摄影杂志",
-            "title": "摄影世界",
-            "xmlUrl": "https://feedx.net/rss/photoworld.xml"
-        },
-        {
-            "description": "Design Milk 是一个分享现代设计与生活方式灵感的网站",
-            "title": "Design Milk",
-            "xmlUrl": "https://design-milk.com/feed/"
-        },
-        {
-            "description": "Magazine on CSS, JavaScript, front-end, accessibility, UX and design. For developers, designers and front-end engineers.s",
-            "title": "Smashing Magazine",
-            "xmlUrl": "https://www.smashingmagazine.com/feed/"
         },
         {
             "description": "知乎每日精选",

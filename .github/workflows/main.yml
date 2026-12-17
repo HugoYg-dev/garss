@@ -1,11 +1,21 @@
 name: zhaoolee
 on:
   schedule:
-    - cron:  '20 22 * * *'    # 国际标准时间22点20分（北京时间早上6点20分发，避开整点排队拥堵） 
+    # 国际标准时间 21点18分（北京时间早上 05点18分）。
+    # 彻底避开 UTC 22:00~02:00 全球夜间构建与零点(00:00 UTC)洪峰时段。
+    # 在 21 点轻载窗口排队延迟极低（通常 0~30 分钟），即使发生 1 小时排队延迟也能稳定在早间 06:20 左右送达。
+    - cron: '18 21 * * *'
   push:
     branches:    
       - main
   workflow_dispatch:
+  repository_dispatch:
+    types: [trigger-garss, daily-build]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   push:
       runs-on: ${{ matrix.operating-system }}

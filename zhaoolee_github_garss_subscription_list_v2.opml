@@ -2,7 +2,7 @@
 <head>
 <title>嘎!RSS</title>
 <dateCreated>Sat, 04 Dec 2021 04:18:35 GMT</dateCreated>
-<dateModified>Thu, 17 Dec 2026 02:28:38 GMT</dateModified>
+<dateModified>Thu, 17 Dec 2026 08:40:42 GMT</dateModified>
 <ownerName>zhaoolee</ownerName>
 <ownerEmail>zhaoolee@gmail.com</ownerEmail>
 <expansionState/>
@@ -18,7 +18,6 @@
 <outline  text="老殁" description="免费推荐优秀软件" htmlUrl="https://www.mpyit.com/feed" language="unknown" title="老殁" type="rss" version="RSS2" xmlUrl="https://www.mpyit.com/feed"/>
 <outline  text="鹏少资源网" description="专注于精品软件收录分享" htmlUrl="https://www.jokerps.com/feed" language="unknown" title="鹏少资源网" type="rss" version="RSS2" xmlUrl="https://www.jokerps.com/feed"/>
 <outline  text="小众软件" description="分享免费、小巧、实用、有趣、绿色的软件" htmlUrl="https://www.appinn.com/feed/" language="unknown" title="小众软件" type="rss" version="RSS2" xmlUrl="https://www.appinn.com/feed/"/>
-<outline  text="懒得勤快的博客" description="懒得勤快，互联网分享精神，勤于发现，乐于分享" htmlUrl="https://masuit.com/rss" language="unknown" title="懒得勤快的博客" type="rss" version="RSS2" xmlUrl="https://masuit.com/rss"/>
 <outline  text="反斗限免" description="反斗软件旗下软件限免资讯网站" htmlUrl="https://free.apprcn.com/feed/" language="unknown" title="反斗限免" type="rss" version="RSS2" xmlUrl="https://free.apprcn.com/feed/"/>
 <outline  text="异次元软件世界" description="极具人气和特色的软件网站！专注于推荐优秀软件、APP应用和互联网资源，每篇图文评测都极其用心，并提供大量软件资源下载。" htmlUrl="https://rsshub.v2fy.com/iplay/home" language="unknown" title="异次元软件世界" type="rss" version="RSS2" xmlUrl="https://rsshub.v2fy.com/iplay/home"/>
 <outline  text="阮一峰的网络日志" description="一个科技博客，讲解的知识通俗易懂" htmlUrl="http://www.ruanyifeng.com/blog/atom.xml" language="unknown" title="阮一峰的网络日志" type="rss" version="RSS2" xmlUrl="http://www.ruanyifeng.com/blog/atom.xml"/>
@@ -198,15 +197,6 @@
 <outline  text="MOOC中国" description="慕课改变你，你改变世界" htmlUrl="https://www.mooc.cn/feed" language="unknown" title="MOOC中国" type="rss" version="RSS2" xmlUrl="https://www.mooc.cn/feed"/>
 <outline  text="青柠学术" description="每个科研小白都有成为大神的潜力" htmlUrl="https://iseex.github.io/feed" language="unknown" title="青柠学术" type="rss" version="RSS2" xmlUrl="https://iseex.github.io/feed"/>
 <outline  text="理想生活实验室" description="为更理想的生活" htmlUrl="https://www.toodaylab.com/rss" language="unknown" title="理想生活实验室" type="rss" version="RSS2" xmlUrl="https://www.toodaylab.com/rss"/>
-<outline  text="Behance" description="Adobe旗下设计网站Behance" htmlUrl="https://www.behance.net/feeds/projects" language="unknown" title="Behance" type="rss" version="RSS2" xmlUrl="https://www.behance.net/feeds/projects"/>
-<outline  text="Behance官方博客" description="Behance官方博客" htmlUrl="https://medium.com/feed/@behance" language="unknown" title="Behance官方博客" type="rss" version="RSS2" xmlUrl="https://medium.com/feed/@behance"/>
-<outline  text="Pinterest" description="图片设计社交" htmlUrl="https://newsroom.pinterest.com/en/feed/posts.xml" language="unknown" title="Pinterest" type="rss" version="RSS2" xmlUrl="https://newsroom.pinterest.com/en/feed/posts.xml"/>
-<outline  text="优设" description="优秀设计联盟-优设网-设计师交流学习平台-看设计文章，学软件教程，找灵感素材，尽在优设网！" htmlUrl="https://www.uisdc.com/feed" language="unknown" title="优设" type="rss" version="RSS2" xmlUrl="https://www.uisdc.com/feed"/>
-<outline  text="腾讯CDC" description="腾讯用户研究与体验设计部" htmlUrl="https://cdc.tencent.com/feed/" language="unknown" title="腾讯CDC" type="rss" version="RSS2" xmlUrl="https://cdc.tencent.com/feed/"/>
-<outline  text="ID公社" description="发现有意味的设计" htmlUrl="http://feeds.feedburner.com/ID" language="unknown" title="ID公社" type="rss" version="RSS2" xmlUrl="http://feeds.feedburner.com/ID"/>
-<outline  text="摄影世界" description="你的随身摄影杂志" htmlUrl="https://feedx.net/rss/photoworld.xml" language="unknown" title="摄影世界" type="rss" version="RSS2" xmlUrl="https://feedx.net/rss/photoworld.xml"/>
-<outline  text="Design Milk" description="Design Milk 是一个分享现代设计与生活方式灵感的网站" htmlUrl="https://design-milk.com/feed/" language="unknown" title="Design Milk" type="rss" version="RSS2" xmlUrl="https://design-milk.com/feed/"/>
-<outline  text="Smashing Magazine" description="Magazine on CSS, JavaScript, front-end, accessibility, UX and design. For developers, designers and front-end engineers.s" htmlUrl="https://www.smashingmagazine.com/feed/" language="unknown" title="Smashing Magazine" type="rss" version="RSS2" xmlUrl="https://www.smashingmagazine.com/feed/"/>
 <outline  text="知乎" description="知乎每日精选" htmlUrl="https://www.zhihu.com/rss" language="unknown" title="知乎" type="rss" version="RSS2" xmlUrl="https://www.zhihu.com/rss"/>
 <outline  text="湾区日报" description="关注创业与技术，每天推送3到5篇优质英文文章" htmlUrl="https://wanqu.co/feed/" language="unknown" title="湾区日报" type="rss" version="RSS2" xmlUrl="https://wanqu.co/feed/"/>
 <outline  text="爱范儿" description="让未来触手可及" htmlUrl="https://www.ifanr.com/feed" language="unknown" title="爱范儿" type="rss" version="RSS2" xmlUrl="https://www.ifanr.com/feed"/>
