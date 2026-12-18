@@ -66,11 +66,6 @@
             "xmlUrl": "https://v2fy.com/feed/"
         },
         {
-            "description": "记录云主机商活动和建站运维教程",
-            "title": "老左笔记",
-            "xmlUrl": "https://www.laozuo.org/feed"
-        },
-        {
             "description": "修改器大神风灵月影",
             "title": "FLiNG Trainer",
             "xmlUrl": "https://flingtrainer.com/feed/"
@@ -1074,6 +1069,11 @@
             "description": "限时免费清单",
             "title": "起点中文网",
             "xmlUrl": "https://rsshub.v2fy.com/qidian/free"
+        },
+        {
+            "description": "记录云主机商活动和建站运维教程",
+            "title": "老左笔记",
+            "xmlUrl": "https://www.laozuo.org/feed"
         },
         {
             "description": "蓝光无损电影",

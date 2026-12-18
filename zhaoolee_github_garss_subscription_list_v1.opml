@@ -30,8 +30,6 @@
             xmlUrl="https://fangyuanxiaozhan.com/feed/" htmlUrl="https://fangyuanxiaozhan.com/feed/"/>
       <outline text="V2方圆" title="V2方圆" type="rss"  
             xmlUrl="https://v2fy.com/feed/" htmlUrl="https://v2fy.com/feed/"/>
-      <outline text="老左笔记" title="老左笔记" type="rss"  
-            xmlUrl="https://www.laozuo.org/feed" htmlUrl="https://www.laozuo.org/feed"/>
       <outline text="FLiNG Trainer" title="FLiNG Trainer" type="rss"  
             xmlUrl="https://flingtrainer.com/feed/" htmlUrl="https://flingtrainer.com/feed/"/>
       <outline text="奔跑中的奶酪" title="奔跑中的奶酪" type="rss"  
@@ -434,6 +432,8 @@
             xmlUrl="https://www.kindle8.cc/feed" htmlUrl="https://www.kindle8.cc/feed"/>
       <outline text="起点中文网" title="起点中文网" type="rss"  
             xmlUrl="https://rsshub.v2fy.com/qidian/free" htmlUrl="https://rsshub.v2fy.com/qidian/free"/>
+      <outline text="老左笔记" title="老左笔记" type="rss"  
+            xmlUrl="https://www.laozuo.org/feed" htmlUrl="https://www.laozuo.org/feed"/>
       <outline text="4K影视屋" title="4K影视屋" type="rss"  
             xmlUrl="https://rsshub.v2fy.com/telegram/channel/dianying4K" htmlUrl="https://rsshub.v2fy.com/telegram/channel/dianying4K"/>
       <outline text="编程笑话" title="编程笑话" type="rss"  

@@ -2,7 +2,7 @@
 <head>
 <title>嘎!RSS</title>
 <dateCreated>Sat, 04 Dec 2021 04:18:35 GMT</dateCreated>
-<dateModified>Fri, 18 Dec 2026 00:40:57 GMT</dateModified>
+<dateModified>Fri, 18 Dec 2026 03:06:22 GMT</dateModified>
 <ownerName>zhaoolee</ownerName>
 <ownerEmail>zhaoolee@gmail.com</ownerEmail>
 <expansionState/>
@@ -26,7 +26,6 @@
 <outline  text="张鑫旭的博客" description="张鑫旭-鑫空间-鑫生活" htmlUrl="https://www.zhangxinxu.com/wordpress/feed/" language="unknown" title="张鑫旭的博客" type="rss" version="RSS2" xmlUrl="https://www.zhangxinxu.com/wordpress/feed/"/>
 <outline  text="方圆小站" description="zhaoolee的杂谈博客" htmlUrl="https://fangyuanxiaozhan.com/feed/" language="unknown" title="方圆小站" type="rss" version="RSS2" xmlUrl="https://fangyuanxiaozhan.com/feed/"/>
 <outline  text="V2方圆" description="防加班办公工具技能宝典" htmlUrl="https://v2fy.com/feed/" language="unknown" title="V2方圆" type="rss" version="RSS2" xmlUrl="https://v2fy.com/feed/"/>
-<outline  text="老左笔记" description="记录云主机商活动和建站运维教程" htmlUrl="https://www.laozuo.org/feed" language="unknown" title="老左笔记" type="rss" version="RSS2" xmlUrl="https://www.laozuo.org/feed"/>
 <outline  text="FLiNG Trainer" description="修改器大神风灵月影" htmlUrl="https://flingtrainer.com/feed/" language="unknown" title="FLiNG Trainer" type="rss" version="RSS2" xmlUrl="https://flingtrainer.com/feed/"/>
 <outline  text="奔跑中的奶酪" description="有智，有趣，有爱" htmlUrl="https://www.runningcheese.com/feed" language="unknown" title="奔跑中的奶酪" type="rss" version="RSS2" xmlUrl="https://www.runningcheese.com/feed"/>
 <outline  text="唐巧的博客" description="记录下自己学习的点滴" htmlUrl="https://blog.devtang.com/atom.xml" language="unknown" title="唐巧的博客" type="rss" version="RSS2" xmlUrl="https://blog.devtang.com/atom.xml"/>
@@ -228,6 +227,7 @@
 <outline  text="书伴" description="为静心阅读而生" htmlUrl="https://feeds.feedburner.com/bookfere" language="unknown" title="书伴" type="rss" version="RSS2" xmlUrl="https://feeds.feedburner.com/bookfere"/>
 <outline  text="kindle吧" description="海量书单阅读分享者" htmlUrl="https://www.kindle8.cc/feed" language="unknown" title="kindle吧" type="rss" version="RSS2" xmlUrl="https://www.kindle8.cc/feed"/>
 <outline  text="起点中文网" description="限时免费清单" htmlUrl="https://rsshub.v2fy.com/qidian/free" language="unknown" title="起点中文网" type="rss" version="RSS2" xmlUrl="https://rsshub.v2fy.com/qidian/free"/>
+<outline  text="老左笔记" description="记录云主机商活动和建站运维教程" htmlUrl="https://www.laozuo.org/feed" language="unknown" title="老左笔记" type="rss" version="RSS2" xmlUrl="https://www.laozuo.org/feed"/>
 <outline  text="4K影视屋" description="蓝光无损电影" htmlUrl="https://rsshub.v2fy.com/telegram/channel/dianying4K" language="unknown" title="4K影视屋" type="rss" version="RSS2" xmlUrl="https://rsshub.v2fy.com/telegram/channel/dianying4K"/>
 <outline  text="编程笑话" description="程序员编程笑话" htmlUrl="https://rsshub.v2fy.com/telegram/channel/programmerjokes" language="unknown" title="编程笑话" type="rss" version="RSS2" xmlUrl="https://rsshub.v2fy.com/telegram/channel/programmerjokes"/>
 <outline  text="薅羊毛" description="各种购物平台的优惠信息" htmlUrl="https://rsshub.v2fy.com/telegram/channel/yangmaoshare" language="unknown" title="薅羊毛" type="rss" version="RSS2" xmlUrl="https://rsshub.v2fy.com/telegram/channel/yangmaoshare"/>
