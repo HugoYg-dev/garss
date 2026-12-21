@@ -716,6 +716,11 @@
             "xmlUrl": "https://www.cnblogs.com/moonout/rss"
         },
         {
+            "description": "Sebastian Raschka 的 Substack 周刊，专注大模型与机器学习研究",
+            "title": "Ahead of AI (Sebastian Raschka)",
+            "xmlUrl": "https://magazine.sebastianraschka.com/feed"
+        },
+        {
             "description": "少数派致力于更好地运用数字产品或科学方法，帮助用户提升工作效率和生活品质",
             "title": "少数派",
             "xmlUrl": "https://sspai.com/feed"

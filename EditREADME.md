@@ -172,6 +172,7 @@
 | <div id="B135" style="text-align: center;"><span>B135</span></div> | 肖恩聊技术 |   | {{latest_content}} | [订阅地址](https://shawnxie.top/rss.xml) |
 | <div id="B136" style="text-align: center;"><span>B136</span></div> | 哥布林学者 |   | {{latest_content}} | [订阅地址](https://feed.cnblogs.com/blog/u/853676/rss/) |
 | <div id="B137" style="text-align: center;"><span>B137</span></div> | MoonOut | 博客园博主，专注 AI、大模型与学术论文速读笔记 | {{latest_content}} | [订阅地址](https://www.cnblogs.com/moonout/rss) |
+| <div id="B138" style="text-align: center;"><span>B138</span></div> | Ahead of AI (Sebastian Raschka) | Sebastian Raschka 的 Substack 周刊，专注大模型与机器学习研究 | {{latest_content}} | [订阅地址](https://magazine.sebastianraschka.com/feed) |
 | <h2 id="数码">数码</h2> |  |   |  |
 | D001 | 少数派 | 少数派致力于更好地运用数字产品或科学方法，帮助用户提升工作效率和生活品质 | {{latest_content}}  |  [订阅地址](https://sspai.com/feed) | 
 | D002 | 数字尾巴 | 分享美好数字生活 | {{latest_content}}  |  [订阅地址](https://www.dgtle.com/rss/dgtle.xml) | 
