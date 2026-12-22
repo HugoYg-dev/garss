@@ -29,6 +29,94 @@ DEFAULT_HEADERS = {
 
 NON_RETRYABLE_CODES = {401, 403, 404, 410}
 
+def parse_feed_bytes(raw_bytes, content_type=""):
+    """
+    安全解析 RSS/Atom 原始字节流。
+    当源站存在截断的多字节字符（如 UTF-8/GBK 按字节截断）时，feedparser 严格解码会失败并错误回退到 MacRoman / Windows-1252 等单字节编码，
+    此处检测编码回退异常或声明编码与实际解析编码不符的情况，使用声明编码/UTF-8/GB18030 进行容错解码后重新解析。
+    """
+    feed = feedparser.parse(raw_bytes)
+    bozo_exc = feed.get("bozo_exception")
+
+    m_ct = re.search(r'charset=["\']?([^\s;"\']+)', content_type or "", re.I)
+    http_enc = m_ct.group(1).strip() if m_ct else ""
+
+    head_bytes = raw_bytes.lstrip(b"\xef\xbb\xbf")[:512]
+    m_xml = re.match(rb'^\s*<\?xml[^>]*encoding=["\']([^"\']+)["\']', head_bytes, re.I)
+    xml_enc = m_xml.group(1).decode("ascii", errors="ignore").strip() if m_xml else ""
+
+    def normalize_enc(enc):
+        low = enc.lower().replace("_", "-")
+        if low in ("gb2312", "gbk", "cp936", "gb18030"):
+            return "gb18030"
+        if low == "utf8":
+            return "utf-8"
+        return low
+
+    single_byte_fallbacks = {"iso-8859-1", "latin1", "latin-1", "ascii", "us-ascii", "windows-1252", "macroman", "iso-8859-2"}
+    actual_enc = normalize_enc(feed.get("encoding") or "")
+    declared_enc = normalize_enc(xml_enc or http_enc or "")
+
+    needs_fallback = (
+        isinstance(bozo_exc, (feedparser.CharacterEncodingOverride, feedparser.CharacterEncodingUnknown))
+        or (declared_enc and declared_enc not in single_byte_fallbacks and actual_enc != declared_enc)
+        or (not declared_enc and actual_enc in {"macroman", "windows-1252", "iso-8859-2"})
+    )
+    if not needs_fallback:
+        return feed
+
+    candidates = []
+    deferred = []
+    for raw_enc in (xml_enc, http_enc):
+        if not raw_enc:
+            continue
+        enc = normalize_enc(raw_enc)
+        if enc in single_byte_fallbacks:
+            if enc not in deferred:
+                deferred.append(enc)
+        elif enc not in candidates:
+            candidates.append(enc)
+
+    for default_enc in ("utf-8", "gb18030"):
+        if default_enc not in candidates:
+            candidates.append(default_enc)
+    for enc in deferred:
+        if enc not in candidates:
+            candidates.append(enc)
+
+    best_text = None
+    best_bad = None
+    for idx, enc in enumerate(candidates):
+        try:
+            decoded = raw_bytes.decode(enc, errors="replace")
+        except LookupError:
+            continue
+        bad = decoded.count("\ufffd")
+        if bad == 0:
+            best_text = decoded
+            break
+        if best_bad is None or bad < best_bad:
+            best_bad = bad
+            best_text = decoded
+        # 若优先候选编码仅存在极少量损坏字符（如摘要按字节截断），直接采用
+        if idx == 0 and enc not in single_byte_fallbacks and bad <= max(5, len(decoded) // 100):
+            break
+
+    if best_text is None:
+        return feed
+
+    cleaned = best_text.lstrip("\ufeff").replace("\ufffd", "")
+    # 剔除 XML 1.0 非法控制字符，保留 \t \n \r
+    cleaned = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", cleaned)
+    cleaned = re.sub(
+        r'^(\s*<\?xml[^>]*encoding=["\'])([^"\']+)(["\'])',
+        r"\1utf-8\3",
+        cleaned,
+        count=1,
+        flags=re.I,
+    )
+    return feedparser.parse(cleaned.encode("utf-8"))
+
 def parse_entry_date(entrie):
     """多级容错解析 RSS 条目发布时间与北京时间日期"""
     pub_parsed = entrie.get("published_parsed") or entrie.get("updated_parsed") or entrie.get("created_parsed")
@@ -199,7 +287,7 @@ def fetch_v2ex_fallback(feed_url="https://www.v2ex.com/index.xml"):
             req = urllib.request.Request(feed_url, headers=headers)
             with opener.open(req, timeout=12) as resp:
                 if resp.status == 200:
-                    feed = feedparser.parse(resp.read())
+                    feed = parse_feed_bytes(resp.read(), resp.headers.get("Content-Type", ""))
                     for entrie in feed.get("entries", []):
                         title = entrie.get("title", "").replace("\n", "").replace("\r", "")
                         link = entrie.get("link", "")
@@ -227,7 +315,7 @@ def fetch_v2ex_fallback(feed_url="https://www.v2ex.com/index.xml"):
                 req = urllib.request.Request(mirror_url, headers=headers)
                 with opener.open(req, timeout=12) as resp:
                     if resp.status == 200:
-                        feed = feedparser.parse(resp.read())
+                        feed = parse_feed_bytes(resp.read(), resp.headers.get("Content-Type", ""))
                         for entrie in feed.get("entries", []):
                             title = entrie.get("title", "").replace("\n", "").replace("\r", "")
                             link = entrie.get("link", "")
@@ -304,7 +392,8 @@ def get_rss_info(feed_url, index, rss_info_list):
             resp.raise_for_status()
 
             # 解析 RSS 响应
-            feed = feedparser.parse(resp.content)
+            content_type = resp.headers.get("content-type", "") if hasattr(resp, "headers") else ""
+            feed = parse_feed_bytes(resp.content, content_type)
             feed_entries = feed.get("entries", [])
             
             # 若内容不是标准 RSS（如部分防火墙质询的 HTML 页面）
